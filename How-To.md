@@ -15,12 +15,20 @@ This kit is designed to give a starting point on how to solder.  These instructi
 1x Pair of wire clippers.
 1x CR2032 battery if one is not included in your pack.
 1x Small blob of blutack is recommended.
+1x Pair of safety glasses is highly recommended when soldering.
 
 # Assemble the Kit
 ## The LED
 The LED that comes with this kit is a special kind of LED with an onboard flashing chip that allows it to slowly change colours.
+
+### 1. Make sure the longer of the two LED's is connected to the "+" side.
 ![Add the LED](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_221512.jpg)
-Make sure the longer of the two LED's is connected to the "+" side.
-![Insert the led most of the way in](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_221555.jpg)
-Make sure you leave enough space to fold the LED around the bottom like so.
+
+### 2. Leave enough space to fold the LED around the bottom like so.
 ![Bend the LED](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_221647.jpg)
+
+### 3. Place the Rocket and the LED on the table with the legs facing up.  The weight should hold the led in position while you solder it, but a little bluetac on the table will help things stop slipping.
+![Solder the LED](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_221835.jpg)
+
+### 4. Finally, use your wire clipper to remove the extra wire.
+![Clip excess wire](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_221937.jpg)
