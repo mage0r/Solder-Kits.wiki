@@ -68,5 +68,5 @@ The LED that comes with this kit is a special kind of LED with an onboard flashi
 ![Place Battery](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222908.jpg)
 
 # Success
-Move the switch to the on position and enjoy your badge!
+### Move the switch to the on position and enjoy your badge!
 ![Switch On](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222931.jpg)
