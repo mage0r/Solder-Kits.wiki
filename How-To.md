@@ -32,3 +32,41 @@ The LED that comes with this kit is a special kind of LED with an onboard flashi
 
 ### 4. Finally, use your wire clipper to remove the extra wire.
 ![Clip excess wire](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_221937.jpg)
+
+## The Battery Holder
+### 1. Place the battery holder in the PCB and hold it in place with a spot of bluetack.
+![Place Battery](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222101.jpg)
+
+### 2. Flipping the PCB over, solder the two pins.
+![Solder Battery](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222138.jpg)
+
+### 3. Trim the excess wires with the side cutters.
+![Battery Trim](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222203.jpg)
+
+### 4. Sometimes it's a good idea to clean up the cuts by touching them with the soldering iron.
+![Battery Solder](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222234.jpg)
+
+## The Switch
+### 1. Place the switch in position and hold it in place with bluetack.
+![Place Switch](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222344.jpg)
+
+### 2. Flip the PCB over again and solder the switch in place.  After you're done, you can trim it again.
+![Solder Switch](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222403.jpg)
+
+## The Resistor
+### 1. The LED's with this kit don't need resistors, so instead we need to bypass the resistor using the pads on the back.
+![Bypass](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222631.jpg)
+
+### 2. Make sure the resistor pads are bridged.
+![Solder Bridge](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222735.jpg)
+
+## The Battery
+### 1. Before inserting the battery, ensure that the switch is off.
+![Switch Off](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222842.jpg)
+
+### 2. With these battery holders, the Battery should be placed with the + side up.
+![Place Battery](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222908.jpg)
+
+# Success
+Move the switch to the on position and enjoy your badge!
+![Switch On](https://dl.dropboxusercontent.com/u/22882311/Solder-Rocket/IMG_20160630_222931.jpg)
